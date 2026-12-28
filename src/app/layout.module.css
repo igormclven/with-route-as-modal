@@ -1,0 +1,5 @@
+.content {
+  min-height: 100dvh;
+  background:
+    radial-gradient(circle at top left, rgb(204 251 241 / 70%), transparent 32rem), #f8fafc;
+}

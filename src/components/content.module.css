@@ -1,0 +1,33 @@
+.content {
+  display: grid;
+  gap: 0.75rem;
+  place-items: center;
+  padding: 2rem;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #0f766e;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin: 0;
+  color: #0f172a;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  line-height: 1;
+}
+
+.route {
+  margin: 0;
+  color: #475569;
+}
+
+.route code {
+  color: #0f172a;
+  font-weight: 700;
+}
